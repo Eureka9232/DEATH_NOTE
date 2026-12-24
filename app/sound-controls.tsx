@@ -75,11 +75,13 @@ export default function SoundControls() {
       </svg>
       <span>{error ? "Retry sound" : on ? "Sound on" : "Sound off"}</span>
     </button>
-    <input aria-label="Sound volume" type="range" min="0" max="1" step=".01" value={level}
-      hidden={!on} onChange={event => {
-        const value = event.currentTarget.valueAsNumber;
-        setLevel(value);
-        setVolume(value);
-      }} />
+    <div className="sound-volume" hidden={!on}>
+      <input aria-label="Sound volume" type="range" min="0" max="1" step=".01" value={level}
+        onChange={event => {
+          const value = event.currentTarget.valueAsNumber;
+          setLevel(value);
+          setVolume(value);
+        }} />
+    </div>
   </div>;
 }
