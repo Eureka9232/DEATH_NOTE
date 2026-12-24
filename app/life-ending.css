@@ -1,0 +1,91 @@
+.verdict .credits[data-life] {
+  background: #000;
+  color: #161c19;
+}
+.credits[data-life]::before {
+  background: linear-gradient(#ffffffac, #ffffffac), url("/gothic-paper.webp") center / 100% 100%;
+  mix-blend-mode: normal;
+  opacity: var(--paper-light);
+}
+.credits[data-life] :is(h3, button) { text-shadow: none; }
+.credits[data-life] h3 { font-size: min(11vw, 9.4dvh); }
+.credits[data-life] button:is(:hover, :focus-visible) { color: #087243; }
+.credits[data-life] .roses, .life-ending .growth {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: min(144vw, 115dvh);
+  aspect-ratio: 1200 / 680;
+}
+/* The finished illustration fades over the live shoot, keeping petals above both soil layers. */
+.credits[data-life] .roses {
+  opacity: var(--flowers);
+  z-index: 1;
+  pointer-events: none;
+}
+.life-ending .growth {
+  transform: scale(var(--zoom));
+  opacity: var(--soil);
+}
+/* Hide the buried part below the near lip, in the same coordinates as the soil. */
+.decay[data-landing] {
+  clip-path: inset(0 0 calc(50% - min(144vw, 115dvh) * var(--zoom) * 162 / 1200) 0);
+}
+.decay[data-landing]:not([data-ready]) { background: none; }
+.decay[data-landing]:not([data-ready])::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(9vw, 8dvh);
+  aspect-ratio: 1.65;
+  border-radius: 10% 75% 50% 75%;
+  background: radial-gradient(ellipse at 40% 30%, #966245, #44291e 42%, #1f1211);
+  translate: -50% calc(-50% + var(--seed-y));
+}
+.life-ending {
+  /* Keep both roses in frame on narrow screens, including the seed's landing. */
+  --zoom: min(var(--camera, 1), tan(atan2(148vw, min(144vw, 115dvh))));
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.life-clock {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  aspect-ratio: 1;
+}
+.life-clock {
+  width: min(120vw, 106dvh);
+  color: #372f21;
+  font: 54px Georgia, serif;
+}
+.decay {
+  position: absolute;
+  inset: 0;
+}
+.decay:not([data-ready]) {
+  background: url("/3d/apple-0.webp") center / min(73vw, 58dvh) auto no-repeat;
+}
+.life-lines {
+  position: absolute;
+  top: 85%;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  font: 400 min(7.5vw, 5.7dvh)/1.17 Death, serif;
+  text-transform: lowercase;
+  text-align: center;
+  text-wrap: balance;
+}
+.life-lines span {
+  grid-area: 1/1;
+  width: 92%;
+  translate: 0 -50%;
+}
+@media (max-aspect-ratio: 3/4) {
+  .life-lines { top: 80%; }
+}

@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 680" width="1200" height="680">
+<title>The Beginning — a young rose shoot and white roses</title>
+<defs>
+  <linearGradient id="teal" x1="0" y1="0" x2=".78" y2=".95">
+    <stop stop-color="#053137"/><stop offset=".35" stop-color="#32ad80"/><stop offset=".52" stop-color="#1c7153"/><stop offset=".56" stop-color="#082523"/><stop offset=".85" stop-color="#124939"/><stop offset="1" stop-color="#041c18"/>
+  </linearGradient>
+  <linearGradient id="vein">
+    <stop stop-color="#acf4ca" stop-opacity="0"/><stop offset=".28" stop-color="#85edcf"/><stop offset="1" stop-color="#58be8b" stop-opacity=".08"/>
+  </linearGradient>
+  <g id="leaf">
+    <path fill="url(#teal)" stroke="#071c1a" stroke-width="1.2" d="M-5 0Q6-1 12-10L15-9 24-18 26-15Q32-23 44-25L42-22 59-25 58-23 80-23 77-21C89-21 101-15 115-14L112-12Q125-7 145-8C127-1 113 16 108 16L108 13Q100 23 85 25L87 22 68 28 71 25 51 26 54 23Q37 26 31 19L32 22Q21 20 15 11L15 14Z"/>
+    <path fill="#8ff4b6" opacity=".12" d="M0 0 27-16 24-9 43-23 40-7 71-21 58-5 91-18 78-6 129-8Q69-14 0 0"/>
+    <path fill="none" stroke="url(#vein)" stroke-width=".9" opacity=".76" d="M-18 2Q39-12 139-7M15-4 25-15M23-5Q32-4 43-22M44-7 61-23M63-9 81-21M84-9 99-17M101-9 113-13M15-3 32 18M30-6Q34 8 53 23M47-8Q52 8 70 24M66-9Q72 7 86 21M86-8Q85 3 107 13M102-9 118 5"/>
+    <path fill="#9bffe6" fill-opacity=".42" d="M5-5 24-18 15-9ZM26-15Q32-23 44-25L36-21ZM43-22 59-25 53-23ZM58-23 80-23 71-22ZM85-21 116-14 105-15ZM12-3Q36-11 99-9 48-9 12-3"/>
+  </g>
+  <linearGradient id="face" x1=".34" y1="0" x2=".55" y2=".94">
+    <stop stop-color="#ffffff"/><stop offset=".12" stop-color="#f8fefb"/><stop offset=".28" stop-color="#e2ebe7"/><stop offset=".53" stop-color="#bacbc9"/><stop offset=".84" stop-color="#809397"/><stop offset="1" stop-color="#3d5358"/>
+  </linearGradient>
+  <linearGradient id="velvet" x1=".72" y1="0" x2=".42" y2=".92">
+    <stop stop-color="#ffffff"/><stop offset=".2" stop-color="#e4eeeb"/><stop offset=".44" stop-color="#b9cacc"/><stop offset=".72" stop-color="#82989b"/><stop offset="1" stop-color="#4f666a"/>
+  </linearGradient>
+  <linearGradient id="lip" x1="0" y1=".05" x2=".95" y2=".23">
+    <stop stop-color="#819092"/><stop offset=".24" stop-color="#dfeae9"/><stop offset=".48" stop-color="#fffffa"/><stop offset=".63" stop-color="#ffffff"/><stop offset=".75" stop-color="#fafdf2"/><stop offset="1" stop-color="#adbfbc"/>
+  </linearGradient>
+  <linearGradient id="glint">
+    <stop stop-color="#8aa4a2" stop-opacity="0"/><stop offset=".36" stop-color="#f6fffc"/><stop offset=".57" stop-color="#fbffff"/><stop offset=".83" stop-color="#eef8fc"/><stop offset="1" stop-color="#0068ce" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="fold" cx=".28" cy=".12" r=".83">
+    <stop stop-color="#eff8f6"/><stop offset=".34" stop-color="#bdcfcf"/><stop offset=".78" stop-color="#7f959a"/><stop offset="1" stop-color="#3a5155"/>
+  </radialGradient>
+  <g id="wide">
+    <path fill="url(#velvet)" d="M-85-49C-68-53-76-76-49-81S-27-90-14-94C13-103 30-80 51-81Q64-81 73-84C66-59 72-41 58-28Q41-11-13-7Q-51-10-85-49"/>
+    <path fill="#3f585f" opacity=".52" d="M-85-49Q-60-50-57-71C-55-49-21-41-11-28L-52-21Z"/>
+    <path fill="url(#face)" d="M-55-62C-29-78-3-89 26-76S63-62 68-70Q65-48 39-35L-11-20Z"/>
+    <path fill="url(#lip)" d="M-76-58C-67-83-44-74-23-89S15-91 35-86Q55-78 73-84C59-68 50-66 23-76S-17-77-42-71Q-66-72-76-58"/>
+    <path fill="url(#glint)" d="M-39-81C-15-86-22-101 13-95L33-87C-2-98-3-90-18-88Z"/>
+  </g>
+  <g id="curve">
+    <path fill="url(#face)" d="M-71-26Q-70-63-51-74C-35-87-15-76 2-87Q27-104 45-93C63-82 58-66 77-63C76-39 44-17 34-5Q-11-19-27-13Z"/>
+    <path fill="url(#fold)" d="M-61-52C-46-74-14-62 13-80Q34-91 52-77C43-67 61-50 77-63Q47-34 35-16C-1-47-40-25-61-52"/>
+    <path fill="url(#lip)" d="M-71-26Q-70-62-51-74C-33-85-15-75 3-88Q27-104 45-93C51-80 29-90 12-81C-19-57-43-79-71-26"/>
+    <path fill="url(#glint)" d="M-53-71C-33-87-12-74 4-88Q26-102 39-95C18-96 10-84-6-81S-30-82-53-71"/>
+    <path fill="#fffffd" opacity=".67" d="M52-83Q62-66 77-63Q61-59 52-83"/>
+  </g>
+  <g id="curl">
+    <path fill="url(#velvet)" d="M-80-9C-72-49-44-60-33-73C-6-105 8-100 39-82Q71-64 72-35L37-16C19-33 10-4-10-5Z"/>
+    <path fill="url(#fold)" d="M-65-18Q-61-56-21-70C-2-78-9-98 18-86C58-68 30-44 66-42Q47-15 28-17L-10-20Z"/>
+    <path fill="url(#lip)" d="M-80-9Q-68-53-29-77Q-10-104 15-94C-7-97 4-79-23-66Q-65-53-80-9"/>
+    <path fill="url(#glint)" d="M-64-42C-44-75-37-61-17-90L-3-96C-21-78-15-75-38-65Z"/>
+    <path fill="url(#face)" d="M13-91Q69-77 72-35C52-53 48-72 13-91"/>
+  </g>
+  <g id="rose">
+    <ellipse rx="93" ry="85" fill="#687c7e"/>
+    <g transform="translate(0 0)">
+      <use xlink:href="#wide" transform="rotate(-14) scale(0.970 1)"/>
+      <use xlink:href="#curve" transform="rotate(41) scale(1.070 0.96)"/>
+      <use xlink:href="#wide" transform="rotate(-70) scale(1.152 0.97)"/>
+      <use xlink:href="#wide" transform="rotate(96) scale(1.166 1.01)"/>
+      <use xlink:href="#curve" transform="rotate(-121) scale(1.081 1.05)"/>
+      <use xlink:href="#wide" transform="rotate(151) scale(0.867 0.99)"/>
+      <use xlink:href="#curve" transform="rotate(197) scale(0.722 0.94)"/>
+    </g>
+    <g transform="translate(1 -3.4)">
+      <use xlink:href="#curve" transform="rotate(-29) scale(0.699 0.82)"/>
+      <use xlink:href="#curl" transform="rotate(38) scale(0.832 0.83)"/>
+      <use xlink:href="#wide" transform="rotate(-92) scale(0.910 0.8)"/>
+      <use xlink:href="#curve" transform="rotate(103) scale(0.916 0.77)"/>
+      <use xlink:href="#curl" transform="rotate(162) scale(1.009 0.89)"/>
+      <use xlink:href="#wide" transform="rotate(222) scale(0.778 0.78)"/>
+    </g>
+    <g transform="translate(2 -6.8)">
+      <use xlink:href="#curl" transform="rotate(4) scale(0.516 0.67)"/>
+      <use xlink:href="#curve" transform="rotate(82) scale(0.537 0.61)"/>
+      <use xlink:href="#curl" transform="rotate(-62) scale(0.642 0.62)"/>
+      <use xlink:href="#curve" transform="rotate(154) scale(0.729 0.63)"/>
+      <use xlink:href="#curl" transform="rotate(226) scale(0.819 0.69)"/>
+    </g>
+    <g transform="translate(3 -10.2)">
+      <use xlink:href="#curve" transform="rotate(33) scale(0.383 0.51)"/>
+      <use xlink:href="#curl" transform="rotate(109) scale(0.362 0.46)"/>
+      <use xlink:href="#curve" transform="rotate(-45) scale(0.438 0.48)"/>
+      <use xlink:href="#curl" transform="rotate(197) scale(0.565 0.53)"/>
+      <use xlink:href="#curve" transform="rotate(-105) scale(0.563 0.48)"/>
+    </g>
+    <g transform="translate(4 -13.6)">
+      <use xlink:href="#curl" transform="rotate(-9) scale(0.304 0.38)"/>
+      <use xlink:href="#curve" transform="rotate(88) scale(0.255 0.34)"/>
+      <use xlink:href="#curl" transform="rotate(185) scale(0.299 0.37)"/>
+      <use xlink:href="#curve" transform="rotate(268) scale(0.331 0.35)"/>
+    </g>
+    <g transform="translate(5 -17)">
+      <use xlink:href="#curve" transform="rotate(53) scale(0.235 0.26)"/>
+      <use xlink:href="#curl" transform="rotate(148) scale(0.219 0.28)"/>
+      <use xlink:href="#curve" transform="rotate(235) scale(0.185 0.245)"/>
+      <use xlink:href="#curl" transform="rotate(320) scale(0.200 0.24)"/>
+    </g>
+    <path fill="url(#face)" d="M-13-17Q-8-40 10-30Q19-25 13-11Q-2 2-13-17"/>
+    <path fill="url(#lip)" d="M-12-14Q-9-31 2-29Q14-28 10-17Q11-24 5-24Q-4-28-12-14M-5-13Q10-17 4-22Q11-21 9-16Q6-12-5-13"/>
+    <path fill="url(#glint)" d="M-3-21Q2-26 6-20Q1-22-3-18"/>
+  </g>
+
+  <linearGradient id="leaf-face" x1=".1" y1=".82" x2=".89" y2=".15">
+    <stop stop-color="#07332d"/><stop offset=".32" stop-color="#0a6b49"/><stop offset=".66" stop-color="#3a9c55"/><stop offset="1" stop-color="#afcc60"/>
+  </linearGradient>
+  <linearGradient id="leaf-fold" x2=".24" y2="1">
+    <stop stop-color="#012e29"/><stop offset=".5" stop-color="#07513b"/><stop offset="1" stop-color="#28804e"/>
+  </linearGradient>
+  <linearGradient id="new-leaf" x1="0" y1=".8" x2=".95" y2=".2">
+    <stop stop-color="#89a29c"/><stop offset=".29" stop-color="#d9e6e2"/><stop offset=".59" stop-color="#fff"/><stop offset="1" stop-color="#fcfffd"/>
+  </linearGradient>
+  <linearGradient id="cane" x1="0" y1="1" x2=".15" y2="0">
+    <stop stop-color="#59482a"/><stop offset=".25" stop-color="#277241"/><stop offset=".65" stop-color="#49873b"/><stop offset="1" stop-color="#527a56"/>
+  </linearGradient>
+  <radialGradient id="drop" cx=".32" cy=".2" r=".9">
+    <stop stop-color="#f1fffd"/><stop offset=".28" stop-color="#bbfff4" stop-opacity=".24"/><stop offset=".65" stop-color="#19463e" stop-opacity=".52"/><stop offset="1" stop-color="#c5fbe2"/>
+  </radialGradient>
+  <!-- Each leaflet starts at the petiole and points along its local x axis. -->
+  <path id="rose-blade" d="M0 0Q7-3 12-12L13-9 21-20 22-17 32-27 32-24 45-32 44-29 58-35 56-32 71-35 69-32 84-33 81-30 95-30 93-27 106-26 103-23 116-21 112-19Q127-14 141-15Q132-11 120-1L121-5 110 6 111 2 101 13 101 9 88 19 89 15 77 23 79 19 64 26 65 23 50 27 52 24 37 25 40 22 26 21 29 18 18 16 19 13Q9 12 0 0Z"/>
+  <g id="leaf-ribs">
+    <path fill="none" stroke="currentColor" opacity=".55" stroke-width="1.2" d="M17-4Q27-10 32-24M31-7Q44-16 46-29M47-10Q59-18 60-32M62-12Q72-19 74-32M78-13Q89-19 93-27M95-15Q104-17 111-22M18-4Q26 1 37 22M34-7Q43-2 51 24M50-10Q62-2 64 23M67-12Q77-5 78 19M81-13Q91-8 89 15M97-15Q105-10 103 7M112-15Q120-13 120-4"/>
+    <path fill="currentColor" d="M-2 1Q55-19 137-15Q55-16-2-1Z"/>
+    <path fill="#f2ffd8" opacity=".24" d="M14-10 21-19 20-14ZM23-17 31-25 30-21ZM34-24 44-31 42-27ZM46-28 57-34 54-30ZM61-31 70-34 68-32ZM72-31 83-32 81-30ZM26-8Q38-14 44-27L40-15 57-28 52-15 70-28 65-16Z"/>
+  </g>
+  <g id="rose-leaflet">
+    <use xlink:href="#rose-blade" fill="url(#leaf-face)" stroke="#174128" stroke-width="1.3"/>
+    <path fill="url(#leaf-fold)" d="M0 0Q55-17 140-15Q132-11 120-1L121-5 110 6 111 2 101 13 101 9 88 19 89 15 77 23 79 19 64 26 65 23 50 27 52 24 37 25 40 22 26 21 29 18 18 16 19 13Q9 12 0 0"/>
+    <path fill="#81efa8" opacity=".18" d="M29-5 46 4 50 21 41 8ZM46-8 61-3 64 21 57 4ZM63-10 77-6 78 18 73 1ZM81-11 91-9 90 12 87 0Z"/>
+    <use xlink:href="#leaf-ribs" color="#c4e888"/>
+  </g>
+  <g id="unfurling">
+    <use xlink:href="#rose-blade" fill="url(#new-leaf)" stroke="#698581" stroke-width="2"/>
+    <path fill="#72928d" opacity=".42" d="M0 0Q64-20 140-15Q108-14 89 14L82 10 63 23 65 18Q27 31 0 0Z"/>
+    <use xlink:href="#leaf-ribs" color="#ffffff"/>
+  </g>
+  <g id="dewdrop">
+    <ellipse fill="#02261f" opacity=".52" cx="1" cy="2" rx="6.4" ry="6"/>
+    <circle r="5.7" fill="url(#drop)"/><circle cx="-1.8" cy="-2" r="1.4" fill="#fff"/>
+  </g>
+  <radialGradient id="ground">
+    <stop stop-color="#1f4641" stop-opacity=".52"/><stop offset=".57" stop-color="#476963" stop-opacity=".2"/><stop offset="1" stop-color="#57756e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="loam" x2="0" y2="1">
+    <stop stop-color="#85634a"/><stop offset=".42" stop-color="#573c2d"/><stop offset=".78" stop-color="#30221b"/><stop offset="1" stop-color="#241e1a"/>
+  </linearGradient>
+  <g id="clods">
+    <path fill="#291e18" d="M-13 2l2-5 5-1 4 3 3-2 6 1 1 4 4-1 3 4-8 1-9-2-9 1Z"/>
+    <path fill="#634938" d="M-12 0l2-4 5-1 3 3-3 3ZM-2 0l4-4 4 1 1 4-5 2ZM8 3l4-3 3 4Z"/>
+    <path fill="#b5916f" d="M-11-2l4-3 3 2-4-1ZM0-1l2-3 3 1-3 1ZM8 3l4-3-1 2Z"/>
+    <path fill="#130f0c" d="M-13 2l7-1-4 2ZM-4 4l3-4 3 4ZM5 6l2-4 4 3Z"/>
+  </g>
+</defs>
+<g id="reflection">
+  <ellipse cx="595" cy="527" rx="433" ry="100" fill="url(#ground)"/>
+  <g stroke="#56746f" fill="none">
+    <ellipse cx="600" cy="512" rx="379" ry="76" opacity=".28"/>
+    <ellipse cx="600" cy="512" rx="411" ry="91" opacity=".16"/>
+    <ellipse cx="600" cy="512" rx="288" ry="51" opacity=".42"/>
+  </g>
+</g>
+<g id="soil-back">
+  <ellipse cx="600" cy="510" rx="155" ry="17" fill="url(#ground)" opacity=".75"/>
+  <path fill="url(#loam)" d="M492 505L508 500 519 497 526 490 534 492 542 485 552 484 561 478 569 480 576 475 595 477 610 473 620 477 627 475 635 480 650 480 655 485 668 486 673 491 683 492 694 500 709 506 657 513 551 512Z"/>
+  <path fill="#362219" d="M516 501l24-11 21-2 8-6 25-2 15-3 23 6 18-1 14 12 27 6-33 5-76 2Z"/>
+  <path fill="#150f0c" d="M544 497Q559 485 578 486L598 481 622 484 630 487 647 487 659 502 546 504Z"/>
+  <use xlink:href="#clods" transform="translate(541 490) rotate(-19)"/>
+  <use xlink:href="#clods" transform="translate(565 481) rotate(-12) scale(.93)"/>
+  <use xlink:href="#clods" transform="translate(589 479) scale(.82)"/>
+  <use xlink:href="#clods" transform="translate(618 478) rotate(8)"/>
+  <use xlink:href="#clods" transform="translate(642 485) rotate(22) scale(1.24)"/>
+  <use xlink:href="#clods" transform="translate(668 492) rotate(10)"/>
+</g>
+<g id="rose-stem">
+  <path fill="url(#cane)" stroke="#213d2a" stroke-width="1.5" d="M594 505Q609 454 597 395C588 350 573 317 594 251Q606 216 610 185L615 186Q611 218 601 253C582 314 596 351 607 393Q619 452 605 505Z"/>
+  <path fill="#c2df78" opacity=".82" d="M597 500Q610 452 600 395C591 350 575 317 596 251Q606 221 610 203Q606 227 598 252C578 318 594 353 602 395Q613 452 597 500Z"/>
+  <path fill="#192921" opacity=".55" d="M604 502Q616 455 603 390Q621 446 604 502M584 311L594 302 592 322Z"/>
+  <path fill="#5e3d26" d="M606 431Q616 430 621 434Q617 425 606 422ZM591 363Q586 364 581 370Q581 361 589 355ZM598 268Q602 267 609 271Q605 263 599 262Z"/>
+  <path fill="#c68654" d="M607 423L616 428 607 426ZM582 367L589 356 590 360Z"/>
+</g>
+<g id="rose-lower">
+  <path fill="#25613a" d="M604 398Q557 344 501 331L502 327Q550 338 600 387L601 367Q609 387 604 398Z"/>
+  <path fill="none" stroke="#8ac75d" stroke-width="2" d="M601 392Q554 342 501 329"/>
+  <path fill="#4b9138" d="M583 372Q582 351 565 344Q578 355 577 368ZM597 387Q573 386 563 375Q585 375 597 387Z"/>
+  <use xlink:href="#rose-leaflet" transform="translate(542 346) scale(-.65 .69) rotate(-68)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(540 345) scale(-.74 .68) rotate(19)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(509 332) scale(-.92 .98) rotate(-22)"/>
+  <use xlink:href="#dewdrop" transform="translate(460 296) scale(.82)"/>
+  <use xlink:href="#dewdrop" transform="translate(470 300) scale(.36)"/>
+</g>
+<g id="rose-middle">
+  <path fill="#155231" d="M586 318Q644 260 715 251L714 246Q632 260 590 305L588 281Q580 307 586 318Z"/>
+  <path fill="none" stroke="#a2ce57" stroke-width="2" d="M587 313Q646 257 716 249"/>
+  <path fill="#427f39" d="M605 294Q605 273 620 264L611 291ZM605 299Q623 299 630 287Z"/>
+  <use xlink:href="#rose-leaflet" transform="translate(641 274) rotate(-69) scale(.52 .59)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(641 275) rotate(51) scale(.59 .7)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(683 257) rotate(-51) scale(.71 .8)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(683 256) rotate(30) scale(.78 .83)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(710 250) rotate(-16) scale(.94 1.14)"/>
+  <use xlink:href="#dewdrop" transform="translate(773 225) scale(.85)"/>
+  <use xlink:href="#dewdrop" transform="translate(762 224) scale(.39)"/>
+  <use xlink:href="#dewdrop" transform="translate(712 276) scale(.56)"/>
+</g>
+<g id="rose-upper">
+  <path fill="#53722d" d="M597 255Q572 213 525 189L528 186Q571 207 597 245L592 226Q602 241 597 255Z"/>
+  <path d="M594 246Q567 210 526 188" fill="none" stroke="#ccbf63" stroke-width="1.8"/>
+  <use xlink:href="#rose-leaflet" transform="translate(549 202) scale(-.62 .66) rotate(-75)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(548 202) scale(-.65 .62) rotate(4)"/>
+  <use xlink:href="#rose-leaflet" transform="translate(530 190) scale(-.83 .91) rotate(-31)"/>
+</g>
+<g id="rose-tip">
+  <path fill="#719578" d="M609 195Q606 171 585 159Q605 166 612 183L627 148Q617 181 614 198Z"/>
+  <use xlink:href="#unfurling" transform="translate(612 187) rotate(-40) scale(.61 .49)"/>
+  <use xlink:href="#unfurling" transform="translate(611 183) scale(-.47 .41) rotate(-52)"/>
+  <use xlink:href="#unfurling" transform="translate(612 180) rotate(-77) scale(.66 .36)"/>
+  <path fill="#446747" d="M607 217Q608 192 633 175Q617 185 607 217Z"/>
+</g>
+<g id="soil-front">
+  <path fill="url(#loam)" d="M485 507L498 501 510 501 513 498 526 496 531 491 553 489 560 494 576 493 585 498 596 496 603 498 614 493 630 494 640 489 654 490 665 495 675 493 686 499 695 498 698 504 714 508 700 510 683 509 675 513 656 512 644 516 625 514 596 518 579 514 562 517 541 512 517 513 512 508Z"/>
+  <path fill="#2d211d" d="M509 504l29-8 1 6 18-5 18 7 21-4 15 6 10-9 17 5 17-6 6 7 9-3 18 7-27 3-20 5-27-4-23 6-35-4-20-5-14 3Z"/>
+  <use xlink:href="#clods" transform="translate(510 502) rotate(-20) scale(.82)"/>
+  <use xlink:href="#clods" transform="translate(535 496) rotate(-8) scale(1.16)"/>
+  <use xlink:href="#clods" transform="translate(561 497) rotate(11) scale(1.1)"/>
+  <use xlink:href="#clods" transform="translate(582 502) rotate(10) scale(.84)"/>
+  <use xlink:href="#clods" transform="translate(603 499) rotate(-9) scale(.63)"/>
+  <use xlink:href="#clods" transform="translate(624 497) rotate(-5) scale(.94)"/>
+  <use xlink:href="#clods" transform="translate(651 493) rotate(13) scale(1.12)"/>
+  <use xlink:href="#clods" transform="translate(679 499) rotate(8) scale(1.22)"/>
+  <use xlink:href="#clods" transform="translate(694 505) rotate(17) scale(.6)"/>
+  <use xlink:href="#clods" transform="translate(547 507) scale(-.8 .75)"/>
+  <use xlink:href="#clods" transform="translate(569 512) scale(.68) rotate(-17)"/>
+  <use xlink:href="#clods" transform="translate(610 510) scale(1.12 .9)"/>
+  <use xlink:href="#clods" transform="translate(639 507) rotate(-14) scale(-.82 .76)"/>
+  <use xlink:href="#clods" transform="translate(670 509) scale(.72 .65)"/>
+  <path fill="#443125" d="M461 512l5-5 6 2 1 4ZM481 516l3-2 2 3ZM515 518l4-3 7 4ZM541 523l3-3 4 1-1 3ZM581 519l4-2 3 3ZM619 521l7-4 3 5ZM699 515l4-3 3 3ZM718 512l4-5 5 3-1 3ZM736 511l2-3 3 2Z"/>
+  <path fill="#b28e67" d="M557 502l8 1-7 2ZM526 505l5-2 3 2ZM589 510l10-2-3 3ZM645 513l6-2-2 3ZM667 500l4-2 6 2ZM577 495l4 2-5 1Z"/>
+</g>
+<g id="garland">
+  <use xlink:href="#leaf" transform="translate(426 481) rotate(203) scale(1.38 1.33)"/>
+  <use xlink:href="#leaf" transform="translate(401 444) rotate(243) scale(.99 1.34)"/>
+  <use xlink:href="#leaf" transform="translate(441 453) rotate(-62) scale(.82 1.12)"/>
+  <use xlink:href="#leaf" transform="translate(425 516) rotate(167) scale(1.28 1.12)"/>
+  <use xlink:href="#leaf" transform="translate(703 471) rotate(-53) scale(.91 1.4)"/>
+  <use xlink:href="#leaf" transform="translate(780 507) rotate(-18) scale(1.45 1.43)"/>
+  <use xlink:href="#leaf" transform="translate(763 508) rotate(21) scale(1.5 1.14)"/>
+  <use xlink:href="#leaf" transform="translate(705 505) rotate(64) scale(.7 1.04)"/>
+  <use xlink:href="#rose" transform="translate(425 456) rotate(-12) scale(1.19 1) rotate(-19)"/>
+  <use xlink:href="#rose" transform="translate(763 489) rotate(12) scale(-1.06 .87) rotate(28)"/>
+  <use xlink:href="#leaf" transform="translate(522 546) rotate(161) scale(.89 .81)"/>
+  <use xlink:href="#leaf" transform="translate(631 576) rotate(14) scale(.57 .66)"/>
+  <path fill="#fefefa" stroke="#b7c8c6" d="M558 561Q580 528 600 563L586 568Q569 570 558 561M898 562Q926 541 942 554Q938 574 898 562M313 560Q299 555 285 564Q289 573 313 560"/>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+.sound-controls {
+  position: fixed;
+  z-index: 40;
+  left: max(3vw, 14px);
+  bottom: max(2dvh, env(safe-area-inset-bottom));
+  mix-blend-mode: difference;
+  color: white;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+.sound-controls button {
+  position: static;
+  pointer-events: auto;
+  font: 12px/1 Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: inherit;
+  gap: 10px;
+}
+.sound-controls button::after { display: none; }
+.sound-controls path { transform-origin: center; transition: transform .23s; }
+.sound-controls [aria-pressed=false] path { transform: scaleY(.22); }
+.sound-controls button:hover path { transform: scaleY(.78); }
+.sound-controls input[type=range] {
+  all: revert;
+  width: min(16vw, 92px);
+  height: 4px;
+  padding: 16px 0 16px 12px;
+  margin: 0;
+  pointer-events: auto;
+  accent-color: white;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .2s, visibility 0s .2s;
+}
+.sound-controls input[type=range][hidden] { display: none; }
+.sound-controls:is(:hover, :has(:focus-visible)) input[type=range] {
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+@media (max-width: 680px), (max-height: 480px) {
+  .sound-controls button { justify-content: center; width: 44px; }
+  .sound-controls span { display: none; }
+  body:has(main.entry) .sound-controls > button[aria-pressed=false] { width: auto; font-size: 10px; gap: 6px; }
+  body:has(main.entry) .sound-controls [aria-pressed=false] span { display: inline; }
+  .sound-controls [aria-pressed=false] svg { opacity: .75; }
+  .sound-controls input[type=range] { position: absolute; left: 0; bottom: 42px; padding-left: 8px; }
+}

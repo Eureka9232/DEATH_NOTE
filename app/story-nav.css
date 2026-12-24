@@ -1,0 +1,122 @@
+.story-nav {
+  --spacing: clamp(28px, 5.1dvh, 48px);
+  position: absolute;
+  --edge: clamp(0px, 2.8vw - 20px, 48px);
+  right: var(--edge);
+  top: 50%;
+  translate: 0 -50%;
+  z-index: 6;
+  color: #f5f2ec;
+  opacity: 0;
+  transition: opacity .22s ease-out, color .35s;
+}
+/* The approach zone stays in place while the dots fade in and out. */
+.story-nav::before {
+  content: "";
+  position: absolute;
+  inset: -24px calc(-1 * var(--edge)) -24px -32px;
+  z-index: -1;
+}
+.story-nav:not([inert]):is(:has(:focus-visible), [data-peek]) {
+  opacity: 1;
+}
+@media (hover: hover) {
+  .story-nav:not([inert]):hover { opacity: 1; }
+}
+@media (hover: none) {
+  .story-nav::before { left: -10px; }
+  .story-nav:not([data-peek]):not(:has(:focus-visible)) button { pointer-events: none; }
+}
+.story-nav[data-light] { color: #17171a; }
+.story-position {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 2px;
+  height: 6px;
+  background: currentColor;
+  opacity: .56;
+  border-radius: 1px;
+  pointer-events: none;
+  transform: translate(-50%, calc((var(--position, 0) + .5) * var(--spacing) - 50%));
+}
+.story-nav button {
+  position: relative;
+  inset: auto;
+  width: 42px;
+  height: var(--spacing);
+  min-height: 0;
+  justify-content: center;
+  color: inherit;
+  font-size: clamp(17px, 2.4dvh, 26px);
+  -webkit-tap-highlight-color: transparent;
+}
+.story-nav button::after { display: none; }
+.story-nav svg { display: block; pointer-events: none; }
+.story-nav line { stroke: currentColor; stroke-opacity: .4; }
+.story-nav circle { transition: r .28s var(--ease), opacity .22s; }
+.story-nav .stop-dot {
+  r: 3px;
+  fill: currentColor;
+  opacity: .64;
+}
+.story-nav .stop-ring {
+  r: 4px;
+  stroke: currentColor;
+  fill: none;
+  opacity: 0;
+}
+.story-nav button:is([aria-current], :focus-visible, :active) .stop-ring {
+  r: var(--ring-radius, 8px);
+  opacity: 1;
+}
+.story-nav button:is([aria-current], :focus-visible, :active) .stop-dot { opacity: 1; }
+/* Keyboard focus follows the circle, leaving the label outside the ring. */
+.story-nav button:focus-visible { outline: none; }
+.story-nav button:focus-visible .stop-ring { stroke-width: 2px; }
+.story-nav span {
+  position: absolute;
+  right: calc(100% + 8px);
+  background: #111114;
+  color: #f5f2ec;
+  padding: .36em .56em;
+  line-height: 1.2;
+  text-transform: lowercase;
+  white-space: nowrap;
+  pointer-events: none;
+  translate: 6px 0;
+  opacity: 0;
+  transition: opacity .18s, translate .26s var(--ease);
+}
+.story-nav button:is(:focus-visible, :active) span { opacity: 1; translate: 0; }
+@media (hover: hover) {
+  .story-nav button:hover .stop-dot { r: 4px; opacity: 1; }
+  .story-nav button:hover span { opacity: 1; translate: 0; }
+}
+@media (max-width: 650px) {
+  .story-position { height: 5px; }
+  .story-nav button { width: 30px; --ring-radius: 6.5px; }
+  .story-nav .stop-dot { r: 2.5px; }
+}
+@media (max-aspect-ratio: 2/3) {
+  .story-nav[data-spread] {
+    --spacing: min(3.2dvh, 28px);
+    top: 1dvh;
+    translate: 0;
+  }
+}
+@media (max-height: 260px) {
+  .story-nav { --spacing: 11dvh; --ring-radius: min(8px, 4dvh); }
+}
+.story:has(.holder-control[data-viewing], .archive-detail:not([hidden]), .print-gallery:not([hidden])) ~ .story-nav {
+  display: none;
+}
+.story-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  background: black;
+  opacity: 0;
+  pointer-events: none;
+}
+.story-curtain[data-active] { pointer-events: auto; }

@@ -1,0 +1,29 @@
+.id-view{position:fixed;inset:0;display:grid;grid-template-rows:clamp(64px,12dvh,120px) 1fr auto;background:radial-gradient(ellipse at 50% 42%,#323034 0%,#161517 48%,#080809 94%);color:#faf8f4;font:14px Arial,sans-serif;overflow:hidden;user-select:none;isolation:isolate}
+.id-view:before{content:"";position:absolute;inset:0;background:url(/film-grain.png) repeat;opacity:.055;pointer-events:none;z-index:-1}
+.id-view button,.id-view a{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;transition:background .2s}
+.id-view button:after{display:none}
+.id-view button:focus-visible,.id-view a:focus-visible{outline:2px solid #efb4b4;outline-offset:4px}
+.id-view svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.id-head,.id-tools{display:flex;align-items:center;justify-content:space-between}
+.id-head{padding:0 4vw;z-index:2}
+.id-head span{width:clamp(136px,17vw,224px);height:80%;background:url(/death-note-logo.svg) center/contain no-repeat;filter:brightness(0) invert(1)}
+.id-stage{display:grid;place-items:center;perspective:1700px;touch-action:none;cursor:grab;min-height:0}
+.id-view .id-model{position:relative;width:min(78vw,87dvh,810px);height:auto;aspect-ratio:85.6/53.98;transform-style:preserve-3d;cursor:grab;opacity:0;border-radius:2.3%/3.65%;background:#7d8485;box-shadow:0 24px 48px #0008}
+.id-stage:active,.id-view .id-model:active{cursor:grabbing}
+.id-model i{position:absolute;inset:0;backface-visibility:hidden;border-radius:inherit;background-image:var(--atlas);background-size:147.976879% 236.489607%;background-position:17.168675% 8.883249%;transform:translateZ(1.8px);box-shadow:inset 0 0 0 1px #ffffff38}
+.id-model i+i{transform:rotateY(180deg) translateZ(1.8px);background-position:74.698795% 89.509306%}
+.id-model i:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 10%,white,transparent 70%);opacity:var(--shine,0)}
+.id-foot{text-align:center;z-index:1;padding-bottom:4dvh;pointer-events:none}
+.id-foot h1{font:normal clamp(38px,6dvh,76px)/1 Hand,serif;margin:0 0 2.5dvh}
+.id-foot p{color:#bab6bb;font-size:13px;margin:2.4dvh 0 0}
+.id-tools{justify-content:center;gap:12px;pointer-events:auto;width:max-content;margin:auto}
+.id-tools button{border:1px solid #ffffff40}
+.id-view [data-action=flip]{background:#f6f4f0;color:#141316;display:flex;justify-content:center;gap:10px;width:180px;border-radius:30px;font-weight:600}
+.id-tools [aria-pressed=true] path{d:path("M15 15l6 6M6.5 10h7")}
+.id-view button:not(.id-model):hover,.id-head a:hover{background:#ffffff24}
+.id-view button[data-action=flip]:hover{background:#dedad6}
+.id-focus .id-foot{display:none}
+@media(max-width:650px){.id-view .id-model{width:min(90vw,76dvh)}.id-foot{padding-bottom:8dvh}.id-foot p{font-size:11px}}
+@media(max-height:620px){.id-foot p,.id-foot h1{display:none}.id-view .id-model{width:min(72vw,89dvh)}.id-foot{padding-bottom:2dvh}.id-view{grid-template-rows:48px 1fr auto}}
+.id-view:has([data-action=zoom][aria-pressed=true]) :is(.id-head span,.id-foot h1){visibility:hidden}
+.id-stage{position:relative}.id-surface{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 22px 24px #0006)}
