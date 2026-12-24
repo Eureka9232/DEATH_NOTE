@@ -62,7 +62,7 @@ At **The End**, click **Start Again** to break the glass and reveal the credits.
 | Action | Control |
 | --- | --- |
 | Begin | Enter a three-part name such as `Aki No Yoru` and press **Enter**. A fictional name works. |
-| Listen | Click **Sound off** to enable sound. Hover over the control to set the volume. |
+| Listen | Sound is on by default. If your browser pauses it, click the name field or start typing. Click **Sound on** to mute or hover to adjust the volume. |
 | Navigate | Scroll, swipe or use **↑** and **↓**. Move to the right edge to reveal chapter markers. |
 | Resume | Reload in the same tab. The browser keeps your name and position in session storage. |
 

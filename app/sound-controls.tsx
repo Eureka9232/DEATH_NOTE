@@ -1,16 +1,28 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { cue, disposeSound, hoverSound, setVolume, soundEnabled, visibility } from "./sound";
+import { cue, disposeSound, hoverSound, resumeSound, setVolume, soundEnabled, visibility } from "./sound";
 import "./sound-controls.css";
 
 export default function SoundControls() {
-  const [on, setOn] = useState(false);
+  const [on, setOn] = useState(true);
   const [level, setLevel] = useState(.68);
   const [error, setError] = useState(false);
   useEffect(() => {
     const abort = new AbortController();
     const options = { signal: abort.signal, capture: true };
+    void soundEnabled(true).catch(error => {
+      if (abort.signal.aborted || error.name === "NotAllowedError") return;
+      setError(true);
+      setOn(false);
+    });
+    const unlock = (event: Event) => {
+      if (event.target instanceof Element && event.target.closest(".sound-controls button")) return;
+      resumeSound();
+    };
+    document.addEventListener("pointerdown", unlock, options);
+    document.addEventListener("touchend", unlock, options);
+    document.addEventListener("keydown", unlock, options);
     const target = (event: Event) => {
       if (!(event.target instanceof Element) || event.target.closest(".sound-controls")) return;
       return event.target.closest("button:enabled,a[href],#name,label[for=name],.print-rotate");
@@ -30,7 +42,7 @@ export default function SoundControls() {
     }, options);
     document.addEventListener("click", event => {
       const item = target(event);
-      if (!item || item.matches("label,.holder-control,.archive-card,.id-model,[data-action=flip]")) return;
+      if (!item || item.matches("label,[data-ready=false],.holder-control,.archive-card,.id-model,[data-action=flip]")) return;
       cue("click", .24, item.matches("[data-choice=yes]") ? .64 : .92);
     }, options);
     const strokes = ["stroke", "quill", "scratch"] as const;

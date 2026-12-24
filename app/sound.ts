@@ -136,7 +136,7 @@ function makeMixer() {
     mix, play, release, duck: finale.duck, stopFinale: finale.stop,
     pan: (value: number) => fade(balance.pan, value, .6),
     level: (value: number) => fade(master.gain, value, .09),
-    resume: () => context.resume(),
+    resume: () => context.state === "running" ? Promise.resolve() : context.resume(),
     suspend: () => context.suspend(),
     dispose() {
       controller.abort();
@@ -215,12 +215,17 @@ export async function soundEnabled(on: boolean) {
   await mixer.resume();
 }
 
+// Autoplay can leave a context suspended until a real user gesture.
+export function resumeSound() {
+  if (enabled && !document.hidden) void mixer?.resume().catch(() => {});
+}
+
 export function visibility() {
   if (!mixer) return;
   if (document.hidden) {
     mixer.release();
     void mixer.suspend();
-  } else if (enabled) void mixer.resume();
+  } else resumeSound();
 }
 
 export function disposeSound() {

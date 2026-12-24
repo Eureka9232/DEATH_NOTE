@@ -26,9 +26,11 @@ function Experience({ restart }: { restart: () => void }) {
   const { stage } = screen;
   const [apple] = useState(createAppleLoader);
   const [name, setName] = useState("");
+  const [attempted, setAttempted] = useState(false);
   const [engaged, setEngaged] = useState(false);
   const input = useRef<HTMLInputElement>(null);
   const ready = fullName.test(name.trim());
+  const showHint = attempted && !ready && stage === "entry";
 
   useEffect(() => {
     let timer: number | undefined;
@@ -78,7 +80,12 @@ function Experience({ restart }: { restart: () => void }) {
         inert={stage !== "entry"}
         onSubmit={(event) => {
           event.preventDefault();
-          if (!ready || stage !== "entry") return;
+          if (stage !== "entry") return;
+          if (!ready) {
+            setAttempted(true);
+            input.current?.focus({ preventScroll: true });
+            return;
+          }
           cue("name_seal", .65);
           input.current?.blur();
           saveProgress({ stage: "story", step: 0, name: name.trim() });
@@ -86,7 +93,7 @@ function Experience({ restart }: { restart: () => void }) {
           setName("");
         }}
       >
-        <label htmlFor="name" onClick={() => setEngaged(true)}>Enter your name</label>
+        <label htmlFor="name" onClick={() => setEngaged(true)}>Enter your full name</label>
         <input
           id="name"
           ref={input}
@@ -100,10 +107,14 @@ function Experience({ restart }: { restart: () => void }) {
           autoComplete="off"
           spellCheck={false}
           enterKeyHint="go"
-          aria-label="Enter your full name in three words"
+          aria-invalid={showHint}
+          aria-describedby={showHint ? "name-hint" : undefined}
         />
         <div className="underline" data-hidden={engaged || !!name || stage === "final"} aria-hidden="true" />
-        <button type="submit" disabled={!ready}>Enter to start</button>
+        <div id="name-hint" role="status">
+          {showHint && <span>Use three words, like <em>Aki No Yoru</em>.</span>}
+        </div>
+        <button type="submit" data-ready={ready}>Enter to start</button>
       </form>
       <div className="ink" aria-hidden="true" />
       <div className="prompt-window">
